@@ -24,7 +24,7 @@ function Island() {
   return <group ref={group}>
     <mesh rotation={[-Math.PI/2,0,0]} position={[0,-1.1,0]}><circleGeometry args={[5.7,96]}/><meshStandardMaterial color="#163d51" roughness={0.28} metalness={0.2}/></mesh>
     <mesh position={[0,-1.28,0]} scale={[5.3,.18,3.5]}><sphereGeometry args={[1,64,32]}/><meshStandardMaterial color="#d8b779" roughness={1}/></mesh>
-    <mesh position={[0,-1.38,0]} scale={[6,.09,4]}><sphereGeometry args={[1,64,32]}/><meshStandardMaterial color="#14546a" transparent opacity={.5} roughness={.22}/></mesh>
+    <mesh position={[0,-1.38,0]} scale={[6,.09,4]}><sphereGeometry args={[1,64,32]}/><meshStandardMaterial ref={water} color="#14546a" transparent opacity={.5} roughness={.22}/></mesh>
     <mesh position={[0,-.8,0]} scale={[2.7,.5,1.7]}><sphereGeometry args={[1,48,24]}/><meshStandardMaterial color="#214b3d" roughness={1}/></mesh>
     {Array.from({length:12},(_,i)=>{const a=i/12*Math.PI*2; const x=Math.cos(a)*2.6,z=Math.sin(a)*1.65; return <group key={i} position={[x,-.35,z]} rotation={[0,-a,0]}>
       <mesh position={[0,.7,0]}><cylinderGeometry args={[.09,.14,1.5,8]}/><meshStandardMaterial color="#73513a"/></mesh>
